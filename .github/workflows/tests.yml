@@ -6,7 +6,8 @@ on:
 
 jobs:
   python:
-    runs-on: ubuntu-latest
+    # Python 3.8 and 3.9 are available through setup-python on Ubuntu 22.04.
+    runs-on: ubuntu-22.04
     strategy:
       fail-fast: false
       matrix:
