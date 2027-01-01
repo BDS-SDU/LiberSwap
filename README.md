@@ -130,4 +130,4 @@ upstream attribution.
 
 This is experimental research code and should be reviewed carefully before use in further development or deployment.
 
-Copyright 2026-2027, Yihao Guo, GPL-3.0-or-later.
+Copyright 2025-2027, Yihao Guo, GPL-3.0-or-later.
