@@ -1,0 +1,3 @@
+# Local testnet account tables contain private keys.
+*_accounts.json
+*.log

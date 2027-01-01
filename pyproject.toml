@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "liberswap"
+version = "0.1.0"
+description = "Standalone reference implementation of the LiberSwap protocol"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0-or-later" }
+authors = [
+  { name = "LiberSwap contributors" },
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security :: Cryptography",
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["liberswap*"]
+
+[tool.setuptools]
+include-package-data = true
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+
+[tool.setuptools.package-data]
+liberswap = [
+  "protocol/README.md",
+  "protocol/rust_crate/**/*.rs",
+  "protocol/rust_crate/Cargo.toml",
+  "protocol/rust_crate/Cargo.lock",
+  "vtd/README.md",
+  "vtd/native/Makefile",
+  "vtd/native/include/*.h",
+  "vtd/native/src/*.cpp",
+  "vtd/native/test/*.cpp",
+]
