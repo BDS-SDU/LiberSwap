@@ -8,18 +8,6 @@ The Python reference package depends only on the Python standard library.
 Optional native implementations are released as source under
 `liberswap/protocol/rust_crate/` and `liberswap/vtd/native/`.
 
-## Hardware
-
-The paper's off-chain evaluation used the following machines. These
-specifications describe the evaluation environment.
-
-| System | CPU | RAM | Storage |
-| --- | --- | --- | --- |
-| Ubuntu 22.04 virtual machine | 8 vCPUs | 8 GB | 60 GB allocated |
-| Windows 11 | Intel Core i7 at 2.9 GHz (x86-64) | 16 GB | Not reported |
-
-The offline Python example runs in a single process with two in-memory ledgers.
-
 ## Build and Install
 
 The following package commands target Ubuntu 22.04 LTS. The Python package
